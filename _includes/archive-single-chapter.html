@@ -1,0 +1,17 @@
+{% if post.forthcoming %}
+  <span class="forthcoming">Forthcoming</span>
+{% else %}
+  <span class="date">{{ post.date | date: "%Y" }}</span>
+{% endif %}
+
+<h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+
+<p>
+  In <em>{{ post.booktitle }}</em>{% if post.editors %}, edited by {{ post.editors }}{% endif %}.
+  {% if post.publisher %}{{ post.publisher }}.{% endif %}
+  {% if post.pages %}pp. {{ post.pages }}.{% endif %}
+</p>
+
+{% if post.paperurl %}
+  <a href="{{ post.paperurl }}">Download</a>
+{% endif %}
