@@ -2,7 +2,7 @@
 title: "Sugar: An Ethnographic Novel By Edward Narain and Tarryn Phillips. Toronto, Buffalo, London: University of Toronto Press. 2024. pp. viii +356, reading guide, references, acknowledgements, glossary. ISBN: 978-1-48-755498-9"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: /publication/2025-12-sugar-ethnographic-novel
 excerpt: 'Review of Sugar: An Ethnographic Novel, by Edward Narain and Tarryn Phillips.'
 date: 2025-12
 venue: 'The Australian Journal of Anthropology'
